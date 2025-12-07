@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Helios Solar Inc – Shopping Cart</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>☀️</text></svg>">
+  <meta name="description" content="Your Helios Solar shopping cart. Review your selected solar lighting products before checkout.">
+</head>
+<body>
+  <div class="page-wrapper">
+    <!-- Header -->
+    <header>
+      <div class="container header-inner">
+        <a href="index.html" class="logo">
+          <div class="logo-icon">H</div>
+          <div class="logo-text">
+            <div>HELIOS</div>
+            <div class="logo-subtitle">SOLAR INC</div>
+          </div>
+        </a>
+
+        <nav>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+
+        <a href="cart.html" class="cart-icon">
+          <span>🛒</span>
+          <span id="cart-count">Cart (0)</span>
+        </a>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <span class="hero-label">Your Cart</span>
+          <h1 class="hero-title">Review Your Selection</h1>
+          <p class="hero-subtext">
+            Review the solar lights you've added to your cart. Ready to brighten your outdoor space sustainably?
+          </p>
+          <div class="hero-actions">
+            <a href="shop.html" class="btn btn-secondary">← Continue Shopping</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img
+            src="https://tuds.ca/cdn/shop/articles/Deck_Lighting_2.jpg?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80"
+            alt="Solar lights and shopping cart"
+            loading="lazy"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Cart Content -->
+    <section>
+      <div class="container">
+        <h2 class="section-heading">Shopping Cart</h2>
+        
+        <!-- Empty Cart Message -->
+        <div id="cart-empty" class="text-center" style="padding: 4rem 0;">
+          <div style="font-size: 4rem; color: var(--medium-gray); margin-bottom: 1rem;">🛒</div>
+          <h3 style="color: var(--text-light); margin-bottom: 1rem;">Your cart is empty</h3>
+          <p style="color: var(--text-light); margin-bottom: 2rem;">
+            Add some sustainable solar lights to brighten your outdoor space!
+          </p>
+          <a href="shop.html" class="btn btn-primary">Browse Products</a>
+        </div>
+
+        <!-- Cart Table -->
+        <div id="cart-table-wrapper" class="checkout-form" style="display: none;">
+          <table class="cart-table">
+            <thead>
+              <tr>
+                <th>Product</th>
+                <th style="text-align: center;">Quantity</th>
+                <th style="text-align: right;">Price</th>
+                <th style="text-align: right;">Total</th>
+                <th style="text-align: center;">Actions</th>
+              </tr>
+            </thead>
+            <tbody id="cart-items">
+              <!-- Cart items will be populated by JavaScript -->
+            </tbody>
+          </table>
+
+          <!-- Cart Summary -->
+          <div class="cart-summary-box">
+            <h3 style="color: var(--primary); margin-bottom: 1.5rem;">Order Summary</h3>
+            
+            <div class="cart-summary-row">
+              <span>Subtotal</span>
+              <span id="cart-subtotal">$0.00</span>
+            </div>
+            
+            <div class="cart-summary-row">
+              <span>Shipping</span>
+              <span id="cart-shipping" style="color: var(--primary);">FREE</span>
+            </div>
+            
+            <div class="cart-summary-row">
+              <span>Estimated Tax</span>
+              <span id="cart-tax">$0.00</span>
+            </div>
+            
+            <div class="cart-summary-row">
+              <span style="color: var(--accent);">Discount (10% off over $100)</span>
+              <span id="cart-discount" style="color: var(--accent);">-$0.00</span>
+            </div>
+            
+            <div class="cart-total-row">
+              <span>Total</span>
+              <span id="cart-total">$0.00</span>
+            </div>
+
+            <div style="margin-top: 2rem; display: flex; gap: 1rem; flex-wrap: wrap;">
+              <button id="clear-cart" class="btn" style="background: #fee; color: #c00; border: 1px solid #fcc; flex: 1;">
+                🗑️ Clear Cart
+              </button>
+              <a href="checkout.html" class="btn btn-primary" style="flex: 2;">
+                🔒 Proceed to Checkout
+              </a>
+            </div>
+            
+            <div style="margin-top: 1.5rem; display: flex; justify-content: space-between; align-items: center;">
+              <div style="display: flex; align-items: center; gap: 0.5rem; color: var(--text-light); font-size: 0.875rem;">
+                <span>🔒</span>
+                <span>Secure checkout · 30-day returns</span>
+              </div>
+              <a href="shop.html" style="color: var(--primary); text-decoration: none; font-weight: 500;">
+                ← Continue Shopping
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Payment Options -->
+    <section style="background: var(--light-gray);">
+      <div class="container">
+        <div class="payment-section">
+          <h2 class="section-heading">Secure Checkout Options</h2>
+          <p class="section-subtitle">Choose from multiple secure payment methods</p>
+          
+          <div class="payment-methods">
+            <div class="payment-method">
+              <div class="payment-method-icon">💳</div>
+              <h3 class="payment-method-title">Credit & Debit Cards</h3>
+              <p class="payment-method-description">All major cards accepted with 256-bit SSL encryption.</p>
+              <ul class="payment-features">
+                <li>Visa, Mastercard, American Express</li>
+                <li>Secure payment processing</li>
+                <li>Instant confirmation</li>
+              </ul>
+            </div>
+            
+            <div class="payment-method">
+              <div class="payment-method-icon">📱</div>
+              <h3 class="payment-method-title">Digital Wallets</h3>
+              <p class="payment-method-description">Fast checkout with Apple Pay, Google Pay, and PayPal.</p>
+              <ul class="payment-features">
+                <li>One-click checkout</li>
+                <li>Enhanced security</li>
+                <li>Buy Now, Pay Later options</li>
+              </ul>
+            </div>
+            
+            <div class="payment-method">
+              <div class="payment-method-icon">🛡️</div>
+              <h3 class="payment-method-title">Secure Shopping</h3>
+              <p class="payment-method-description">Your security is our top priority with PCI DSS compliance.</p>
+              <ul class="payment-features">
+                <li>PCI DSS compliant</li>
+                <li>Fraud protection</li>
+                <li>30-day money-back guarantee</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section>
+      <div class="container">
+        <div class="two-column">
+          <div>
+            <h3 style="color: var(--primary); margin-bottom: 1rem;">Need Help Choosing?</h3>
+            <p style="color: var(--text-light); margin-bottom: 1rem;">
+              Our lighting experts can help you select the perfect solar lights for your space.
+            </p>
+            <a href="contact.html" class="btn btn-secondary">Contact Our Experts</a>
+          </div>
+          <div>
+            <h3 style="color: var(--primary); margin-bottom: 1rem;">Free Shipping & Returns</h3>
+            <p style="color: var(--text-light);">
+              Enjoy free shipping on orders over $50 and 30-day hassle-free returns on all products.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container footer-inner">
+        <div>
+          <h3>About Helios</h3>
+          <ul class="footer-links">
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="about.html#sustainability">Sustainability</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="#">Careers</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Shop</h3>
+          <ul class="footer-links">
+            <li><a href="shop.html">All Products</a></li>
+            <li><a href="shop.html#pathway">Pathway Lights</a></li>
+            <li><a href="shop.html#garden">Garden Lights</a></li>
+            <li><a href="shop.html#deck">Deck Lights</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Support</h3>
+          <ul class="footer-links">
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Shipping Info</a></li>
+            <li><a href="#">Returns & Exchanges</a></li>
+            <li><a href="#">Warranty</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Connect</h3>
+          <p style="color: rgba(255,255,255,0.8); margin-bottom: 1rem; font-size: 0.95rem;">
+            Follow us for updates and inspiration
+          </p>
+          <div class="footer-social">
+            <a href="#" class="social-icon">📘</a>
+            <a href="#" class="social-icon">📸</a>
+            <a href="#" class="social-icon">🐦</a>
+            <a href="#" class="social-icon">📌</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © 2025 Helios Solar Inc. All rights reserved. • Made with ☀️ for a greener planet
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

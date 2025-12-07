@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Helios Solar Inc – Checkout</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>☀️</text></svg>">
+</head>
+<body>
+  <div class="page-wrapper">
+    <header>
+      <div class="container header-inner">
+        <a href="index.html" class="logo">
+          <div class="logo-icon">H</div>
+          <div class="logo-text">
+            <div>HELIOS</div>
+            <div class="logo-subtitle">SOLAR INC</div>
+          </div>
+        </a>
+
+        <nav>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+
+        <a href="cart.html" class="cart-icon">
+          <span>🛒</span>
+          <span id="cart-count">Cart (0)</span>
+        </a>
+      </div>
+    </header>
+
+    <section class="checkout-container">
+      <div class="container">
+        <div style="text-align: center; margin-bottom: 3rem;">
+          <span class="hero-label">Secure Checkout</span>
+          <h1 class="hero-title" style="background: linear-gradient(135deg, var(--primary), var(--secondary)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin: 0.5rem 0;">
+            Complete Your Purchase
+          </h1>
+          <p class="section-subtitle">Enter your details to complete your order securely</p>
+        </div>
+
+        <div class="checkout-grid">
+          <!-- Checkout Form -->
+          <div class="checkout-form">
+            <form id="checkout-form">
+              <!-- Contact Information -->
+              <div class="form-section">
+                <h3 class="form-section-title">Contact Information</h3>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="first-name">First Name</label>
+                    <input type="text" id="first-name" name="first-name" required>
+                  </div>
+                  <div class="form-group">
+                    <label for="last-name">Last Name</label>
+                    <input type="text" id="last-name" name="last-name" required>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label for="email">Email Address</label>
+                  <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                  <label for="phone">Phone Number</label>
+                  <input type="tel" id="phone" name="phone" required>
+                </div>
+              </div>
+
+              <!-- Shipping Address -->
+              <div class="form-section">
+                <h3 class="form-section-title">Shipping Address</h3>
+                <div class="form-group">
+                  <label for="address">Street Address</label>
+                  <input type="text" id="address" name="address" required>
+                </div>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="city">City</label>
+                    <input type="text" id="city" name="city" required>
+                  </div>
+                  <div class="form-group">
+                    <label for="state">State/Province</label>
+                    <input type="text" id="state" name="state" required>
+                  </div>
+                </div>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="zip">ZIP/Postal Code</label>
+                    <input type="text" id="zip" name="zip" required>
+                  </div>
+                  <div class="form-group">
+                    <label for="country">Country</label>
+                    <select id="country" name="country" required>
+                      <option value="">Select Country</option>
+                      <option value="US">United States</option>
+                      <option value="CA">Canada</option>
+                      <option value="UK">United Kingdom</option>
+                      <option value="AU">Australia</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Payment Method -->
+              <div class="form-section">
+                <h3 class="form-section-title">Payment Method</h3>
+                <div class="payment-methods" style="margin: 1rem 0;">
+                  <div class="payment-method" style="cursor: pointer; padding: 1rem; border: 2px solid var(--primary); background: var(--primary-light);">
+                    <div style="display: flex; align-items: center; gap: 1rem;">
+                      <div style="font-size: 1.5rem;">💳</div>
+                      <div>
+                        <div style="font-weight: 600;">Credit/Debit Card</div>
+                        <div style="font-size: 0.875rem; color: var(--text-light);">Pay with your card securely</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="card-name">Name on Card</label>
+                  <input type="text" id="card-name" name="card-name" required>
+                </div>
+                <div class="form-group">
+                  <label for="card-number">Card Number</label>
+                  <input type="text" id="card-number" name="card-number" placeholder="1234 5678 9012 3456" required>
+                </div>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="expiry">Expiry Date</label>
+                    <input type="text" id="expiry" name="expiry" placeholder="MM/YY" required>
+                  </div>
+                  <div class="form-group">
+                    <label for="cvc">CVC</label>
+                    <input type="text" id="cvc" name="cvc" placeholder="123" required>
+                  </div>
+                </div>
+
+                <div class="payment-icons">
+                  <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Visa_Inc._logo.svg" alt="Visa" style="height: 20px;">
+                  <img src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Mastercard-logo.svg" alt="Mastercard" style="height: 20px;">
+                  <img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/American_Express_logo_%282018%29.svg" alt="American Express" style="height: 20px;">
+                  <img src="https://upload.wikimedia.org/wikipedia/commons/b/b7/PayPal_Logo_Icon_2014.svg" alt="PayPal" style="height: 20px;">
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width: 100%; padding: 1rem; font-size: 1.1rem; margin-top: 2rem;">
+                Complete Order • $0.00
+              </button>
+            </form>
+          </div>
+
+          <!-- Order Summary -->
+          <div class="checkout-form" style="position: sticky; top: 6rem;">
+            <h3 class="form-section-title">Order Summary</h3>
+            
+            <div id="order-summary" style="margin-bottom: 2rem;">
+              <!-- Cart items will be populated here -->
+              <div style="text-align: center; padding: 2rem; color: var(--text-light);">
+                <div style="font-size: 2rem; margin-bottom: 1rem;">🛒</div>
+                <p>Your cart is empty</p>
+                <a href="shop.html" class="btn btn-secondary" style="margin-top: 1rem;">Continue Shopping</a>
+              </div>
+            </div>
+
+            <div style="border-top: 2px solid var(--primary-light); padding-top: 1.5rem;">
+              <div style="display: flex; justify-content: space-between; margin-bottom: 0.75rem;">
+                <span>Subtotal</span>
+                <span id="cart-subtotal">$0.00</span>
+              </div>
+              <div style="display: flex; justify-content: space-between; margin-bottom: 0.75rem; color: var(--primary);">
+                <span>Shipping</span>
+                <span id="cart-shipping">FREE</span>
+              </div>
+              <div style="display: flex; justify-content: space-between; margin-bottom: 0.75rem;">
+                <span>Tax</span>
+                <span id="cart-tax">$0.00</span>
+              </div>
+              <div style="display: flex; justify-content: space-between; margin-bottom: 1.5rem; color: var(--accent);">
+                <span>Discount (10% off over $100)</span>
+                <span id="cart-discount">-$0.00</span>
+              </div>
+              
+              <div style="border-top: 2px solid var(--primary-light); padding-top: 1.5rem; margin-top: 1.5rem;">
+                <div style="display: flex; justify-content: space-between; font-size: 1.25rem; font-weight: 600;">
+                  <span>Total</span>
+                  <span id="cart-total">$0.00</span>
+                </div>
+              </div>
+            </div>
+
+            <div style="margin-top: 2rem; padding: 1.5rem; background: var(--primary-light); border-radius: var(--radius-md);">
+              <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem;">
+                <div style="font-size: 1.5rem;">🔒</div>
+                <div>
+                  <div style="font-weight: 600;">Secure Payment</div>
+                  <div style="font-size: 0.875rem; color: var(--text-light);">All transactions are encrypted and secure</div>
+                </div>
+              </div>
+              <div style="display: flex; align-items: center; gap: 1rem;">
+                <div style="font-size: 1.5rem;">✓</div>
+                <div>
+                  <div style="font-weight: 600;">30-Day Return Policy</div>
+                  <div style="font-size: 0.875rem; color: var(--text-light);">Full refund if not satisfied</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container footer-inner">
+        <div>
+          <h3>About Helios</h3>
+          <ul class="footer-links">
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="about.html#sustainability">Sustainability</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="#">Careers</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Shop</h3>
+          <ul class="footer-links">
+            <li><a href="shop.html">All Products</a></li>
+            <li><a href="shop.html#pathway">Pathway Lights</a></li>
+            <li><a href="shop.html#garden">Garden Lights</a></li>
+            <li><a href="shop.html#deck">Deck Lights</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Support</h3>
+          <ul class="footer-links">
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Shipping Info</a></li>
+            <li><a href="#">Returns & Exchanges</a></li>
+            <li><a href="#">Warranty</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Connect</h3>
+          <p style="color: rgba(255,255,255,0.8); margin-bottom: 1rem; font-size: 0.95rem;">
+            Follow us for updates and inspiration
+          </p>
+          <div class="footer-social">
+            <a href="#" class="social-icon">📘</a>
+            <a href="#" class="social-icon">📸</a>
+            <a href="#" class="social-icon">🐦</a>
+            <a href="#" class="social-icon">📌</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © 2025 Helios Solar Inc. All rights reserved. • Made with ☀️ for a greener planet
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Helios Solar Inc – Shop Solar Lights</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>☀️</text></svg>">
+  <meta name="description" content="Shop premium solar-powered outdoor lighting from Helios Solar Inc. Pathway lights, garden lights, deck lights, and more. Sustainable, beautiful, and energy-efficient.">
+</head>
+<body>
+  <div class="page-wrapper">
+    <header>
+      <div class="container header-inner">
+        <a href="index.html" class="logo">
+          <div class="logo-icon">H</div>
+          <div class="logo-text">
+            <div>HELIOS</div>
+            <div class="logo-subtitle">SOLAR INC</div>
+          </div>
+        </a>
+
+        <nav>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html" class="active">Shop</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+
+        <a href="cart.html" class="cart-icon">
+          <span>🛒</span>
+          <span id="cart-count">Cart (0)</span>
+        </a>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <span class="hero-label">Premium Solar Lighting</span>
+          <h1 class="hero-title">Illuminate Your Outdoors Sustainably</h1>
+          <p class="hero-subtext">
+            Discover our collection of solar-powered outdoor lights designed to enhance your home's beauty while saving energy. From pathway markers to decorative garden lights, find the perfect sustainable lighting solution.
+          </p>
+          <div class="hero-actions">
+            <a href="#pathway" class="btn btn-primary">Shop Pathway Lights</a>
+            <a href="#categories" class="btn btn-secondary">Browse All Categories</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img
+            src="https://m.media-amazon.com/images/I/812D-Qy60fL.jpg?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80"
+            alt="Modern solar pathway lights illuminating a garden walkway at dusk"
+            loading="lazy"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Categories -->
+    <section id="categories">
+      <div class="container">
+        <h2 class="section-heading">Shop by Category</h2>
+        <p class="section-subtitle">Find the perfect solar lights for every area of your outdoor space</p>
+
+        <div class="category-grid">
+          <a href="#pathway" class="category-card">
+            <div class="category-image">
+              <img
+                src="https://in-lite.com/media/images/Category/landscape_lighting_us/il_website_driveway_1.jpg?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                alt="Elegant solar pathway lights along a stone walkway"
+                loading="lazy"
+              />
+            </div>
+            <div class="category-name">Pathway & Driveway Lights</div>
+          </a>
+
+          <a href="#garden" class="category-card">
+            <div class="category-image">
+              <img
+                src="https://bluejayirrigation.com/wp-content/uploads/2019/07/Landscape-Lighting-Guide.jpg?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                alt="Solar garden lights among blooming flowers and plants"
+                loading="lazy"
+              />
+            </div>
+            <div class="category-name">Garden & Landscape Lights</div>
+          </a>
+
+          <a href="#deck" class="category-card">
+            <div class="category-image">
+              <img
+                src="https://images.unsplash.com/photo-1565538810643-b5bdb714032a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                alt="Modern solar deck lights on a wooden patio"
+                loading="lazy"
+              />
+            </div>
+            <div class="category-name">Deck & Patio Lights</div>
+          </a>
+
+          <a href="#security" class="category-card">
+            <div class="category-image">
+              <img
+                src="https://images.homedepot.ca/productimages/p_1001389208.jpg?product-images=l?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                alt="Solar security lights illuminating a home entrance"
+                loading="lazy"
+              />
+            </div>
+            <div class="category-name">Security & Motion Lights</div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Filter Bar -->
+    <section>
+      <div class="container">
+        <div class="filter-bar">
+          <div class="filter-group">
+            <label for="filter-category">Filter by Category</label>
+            <select id="filter-category">
+              <option value="all">All Products</option>
+              <option value="pathway">Pathway Lights</option>
+              <option value="garden">Garden Lights</option>
+              <option value="deck">Deck & Step Lights</option>
+              <option value="security">Security Lights</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label for="filter-sort">Sort by</label>
+            <select id="filter-sort">
+              <option value="popular">Most Popular</option>
+              <option value="low">Price: Low to High</option>
+              <option value="high">Price: High to Low</option>
+              <option value="rating">Highest Rated</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label for="filter-price">Price Range</label>
+            <select id="filter-price">
+              <option value="all">All Prices</option>
+              <option value="under-50">Under $50</option>
+              <option value="50-100">$50 - $100</option>
+              <option value="100-200">$100 - $200</option>
+              <option value="200-plus">$200+</option>
+            </select>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pathway Lights -->
+    <section class="products-section" id="pathway" data-category="pathway">
+      <div class="container">
+        <h2 class="section-heading">Pathway & Driveway Lights</h2>
+        <p class="section-subtitle">Guide your steps with warm, elegant lighting that enhances your home's curb appeal</p>
+
+        <div class="product-grid">
+          <article class="product-card" data-product-id="path-001">
+            <div class="product-badge">Best Seller</div>
+            <div class="product-image">
+              <img
+                src="https://m.media-amazon.com/images/I/81xmjyR0rxL._AC_UF894,1000_QL80_.jpg?ixlib=rb-4.0.3&auto=format&fit=crop&w=900&q=80"
+                alt="Modern black solar pathway lights along a garden walkway"
+                loading="lazy"
+              />
+            </div>
+            <div class="product-content">
+              <h3 class="product-title">Helios Modern Pathway Set (8-Pack)</h3>
+              <p class="product-description">Sleek black aluminum pathway lights with warm LED illumination. Weather-resistant and easy installation.</p>
+              <div class="product-price">
+                <span class="current-price">$89.99</span>
+                <span class="original-price">$119.99</span>
+              </div>
+              <div class="product-rating">
+                <span class="stars">★★★★★</span>
+                <span class="rating-count">(428 reviews)</span>
+              </div>
+              <div class="product-actions">
+                <button class="add-to-cart">🛒 Add to Cart</button>
+                <button class="buy-now">⚡ Buy Now</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-product-id="path-002">
+            <div class="product-badge">New Arrival</div>
+            <div class="product-image">
+              <img
+                src="https://m.media-amazon.com/images/I/81E31OTA2LL.jpg?ixlib=rb-4.0.3&auto=format&fit=crop&w=900&q=80"
+                alt="Brass solar driveway markers with geometric design"
+                loading="lazy"
+              />
+            </div>
+            <div class="product-content">
+              <h3 class="product-title">Geometric Brass Driveway Markers</h3>
+              <p class="product-description">Elegant brass finish with geometric cutouts that create beautiful light patterns on your driveway.</p>
+              <div class="product-price">
+                <span class="current-price">$129.99</span>
+              </div>
+              <div class="product-rating">
+                <span class="stars">★★★★☆</span>
+                <span class="rating-count">(196 reviews)</span>
+              </div>
+              <div class="product-actions">
+                <button class="add-to-cart">🛒 Add to Cart</button>
+                <button class="buy-now">⚡ Buy Now</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-product-id="path-003">
+            <div class="product-badge">Sale</div>
+            <div class="product-image">
+              <img
+                src="https://img4.dhresource.com/webp/m/0x0/f3/albu/jc/j/13/bd6e040d-1d06-46f4-b099-14eb66b13c5a.jpg?ixlib=rb-4.0.3&auto=format&fit=crop&w=900&q=80"
+                alt="Solar-powered cobblestone effect pathway lights"
+                loading="lazy"
+              />
+            </div>
+            <div class="product-content">
+              <h3 class="product-title">Cobblestone Solar Path Lights (6-Pack)</h3>
+              <p class="product-description">Natural stone appearance with integrated solar panels. Perfect for rustic or traditional gardens.</p>
+              <div class="product-price">
+                <span class="current-price">$74.99</span>
+                <span class="original-price">$99.99</span>
+              </div>
+              <div class="product-rating">
+                <span class="stars">★★★★★</span>
+                <span class="rating-count">(312 reviews)</span>
+              </div>
+              <div class="product-actions">
+                <button class="add-to-cart">🛒 Add to Cart</button>
+                <button class="buy-now">⚡ Buy Now</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-product-id="path-004">
+            <div class="product-image">
+              <img
+                src="https://i.ebayimg.com/00/s/MTUwMFgxNTAw/z/SGQAAOSwmRBhpaXr/$_57.JPG?set_id=8800005007?ixlib=rb-4.0.3&auto=format&fit=crop&w=900&q=80"
+                alt="Minimalist solar pathway lights with clear glass"
+                loading="lazy"
+              />
+            </div>
+            <div class="product-content">
+              <h3 class="product-title">Clear Glass Pathway Lights</h3>
+              <p class="product-description">Minimalist design with clear tempered glass. Provides crisp, bright illumination for modern landscapes.</p>
+              <div class="product-price">
+                <span class="current-price">$109.99</span>
+              </div>
+              <div class="product-rating">
+                <span class="stars">★★★★☆</span>
+                <span class="rating-count">(187 reviews)</span>
+              </div>
+              <div class="product-actions">
+                <button class="add-to-cart">🛒 Add to Cart</button>
+                <button class="buy-now">⚡ Buy Now</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Garden Lights -->
+    <section class="products-section" id="garden" data-category="garden">
+      <div class="container">
+        <h2 class="section-heading">Garden & Landscape Lighting</h2>
+        <p class="section-subtitle">Highlight your garden's beauty with subtle, artistic solar lighting</p>
+
+        <div class="product-grid">
+          <article class="product-card" data-product-id="garden-001">
+            <div class="product-badge">Editor's Pick</div>
+            <div class="product-image">
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHLDwur09Ja1RXkJrHmydzjExwBEPML0BK8g&s?ixlib=rb-4.0.3&auto=format&fit=crop&w=900&q=80"
+                alt="Solar-powered flower-shaped garden lights"
+                loading="lazy"
+              />
+            </div>
+            <div class="product-content">
+              <h3 class="product-title">Floral Solar Garden Lights (Set of 4)</h3>
+              <p class="product-description">Charming flower-shaped lights that blend seamlessly into garden beds. Multi-color LED options available.</p>
+              <div class="product-price">
+                <span class="current-price">$49.99</span>
+              </div>
+              <div class="product-rating">
+                <span class="stars">★★★★★</span>
+                <span class="rating-count">(524 reviews)</span>
+              </div>
+              <div class="product-actions">
+                <button class="add-to-cart">🛒 Add to Cart</button>
+                <button class="buy-now">⚡ Buy Now</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-product-id="garden-002">
+            <div class="product-badge">Smart Home</div>
+            <div class="product-image">
+              <img
+                src="https://m.media-amazon.com/images/I/61f5wHnUY5L._AC_UF894,1000_QL80_.jpg?ixlib=rb-4.0.3&auto=format&fit=crop&w=900&q=80"
+                alt="WiFi-enabled solar garden lights with app control"
+                loading="lazy"
+              />
+            </div>
+            <div class="product-content">
+              <h3 class="product-title">Smart Solar Garden Lights</h3>
+              <p class="product-description">Control brightness and colors via smartphone app. Schedule on/off times and create lighting scenes.</p>
+              <div class="product-price">
+                <span class="current-price">$159.99</span>
+              </div>
+              <div class="product-rating">
+                <span class="stars">★★★★☆</span>
+                <span class="rating-count">(89 reviews)</span>
+              </div>
+              <div class="product-actions">
+                <button class="add-to-cart">🛒 Add to Cart</button>
+                <button class="buy-now">⚡ Buy Now</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-product-id="garden-003">
+            <div class="product-image">
+              <img
+                src="https://m.media-amazon.com/images/I/814KPjw1saL._AC_UF894,1000_QL80_.jpg?ixlib=rb-4.0.3&auto=format&fit=crop&w=900&q=80"
+                alt="Solar-powered rock-shaped garden lights"
+                loading="lazy"
+              />
+            </div>
+            <div class="product-content">
+              <h3 class="product-title">Natural Rock Solar Lights</h3>
+              <p class="product-description">Realistic rock appearance that hides the solar panel. Perfect for natural-looking landscapes.</p>
+              <div class="product-price">
+                <span class="current-price">$34.99</span>
+                <span class="original-price">$44.99</span>
+              </div>
+              <div class="product-rating">
+                <span class="stars">★★★★☆</span>
+                <span class="rating-count">(276 reviews)</span>
+              </div>
+              <div class="product-actions">
+                <button class="add-to-cart">🛒 Add to Cart</button>
+                <button class="buy-now">⚡ Buy Now</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-product-id="garden-004">
+            <div class="product-image">
+              <img
+                src="https://m.media-amazon.com/images/I/61GM9xEzWJL._AC_UF894,1000_QL80_.jpg?ixlib=rb-4.0.3&auto=format&fit=crop&w=900&q=80"
+                alt="Color-changing solar garden orb lights"
+                loading="lazy"
+              />
+            </div>
+            <div class="product-content">
+              <h3 class="product-title">Color-Changing Solar Orbs (Set of 3)</h3>
+              <p class="product-description">Glowing orbs that automatically cycle through colors or stay on your favorite hue.</p>
+              <div class="product-price">
+                <span class="current-price">$79.99</span>
+              </div>
+              <div class="product-rating">
+                <span class="stars">★★★★★</span>
+                <span class="rating-count">(341 reviews)</span>
+              </div>
+              <div class="product-actions">
+                <button class="add-to-cart">🛒 Add to Cart</button>
+                <button class="buy-now">⚡ Buy Now</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Deck & Patio Lights -->
+    <section class="products-section" id="deck" data-category="deck">
+      <div class="container">
+        <h2 class="section-heading">Deck, Patio & Step Lighting</h2>
+        <p class="section-subtitle">Create a cozy, safe outdoor living space with integrated solar lighting</p>
+
+        <div class="product-grid">
+          <article class="product-card" data-product-id="deck-001">
+            <div class="product-badge">Waterproof</div>
+            <div class="product-image">
+              <img
+                src="https://deckstore.ca/wp-content/uploads/2023/10/outdoor_deck_with_bright_lights.webp?ixlib=rb-4.0.3&auto=format&fit=crop&w=900&q=80"
+                alt="Recessed solar deck lights on wooden boards"
+                loading="lazy"
+              />
+            </div>
+            <div class="product-content">
+              <h3 class="product-title">Recessed Solar Deck Lights (12-Pack)</h3>
+              <p class="product-description">Flush-mounted lights that install directly into deck boards. IP67 waterproof rating.</p>
+              <div class="product-price">
+                <span class="current-price">$149.99</span>
+              </div>
+              <div class="product-rating">
+                <span class="stars">★★★★★</span>
+                <span class="rating-count">(412 reviews)</span>
+              </div>
+              <div class="product-actions">
+                <button class="add-to-cart">🛒 Add to Cart</button>
+                <button class="buy-now">⚡ Buy Now</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-product-id="deck-002">
+            <div class="product-image">
+              <img
+                src="https://m.media-amazon.com/images/I/91xb+3ofpHL._AC_UF894,1000_QL80_.jpg?ixlib=rb-4.0.3&auto=format&fit=crop&w=900&q=80"
+                alt="Solar-powered stair lights on concrete steps"
+                loading="lazy"
+              />
+            </div>
+            <div class="product-content">
+              <h3 class="product-title">Solar Stair Tread Lights</h3>
+              <p class="product-description">Low-profile lights that mount on stair risers. Motion sensor mode available for energy saving.</p>
+              <div class="product-price">
+                <span class="current-price">$89.99</span>
+                <span class="original-price">$119.99</span>
+              </div>
+              <div class="product-rating">
+                <span class="stars">★★★★☆</span>
+                <span class="rating-count">(198 reviews)</span>
+              </div>
+              <div class="product-actions">
+                <button class="add-to-cart">🛒 Add to Cart</button>
+                <button class="buy-now">⚡ Buy Now</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-product-id="deck-003">
+            <div class="product-badge">Warm White</div>
+            <div class="product-image">
+              <img
+                src="https://m.media-amazon.com/images/I/81A6iknED+L.jpg?ixlib=rb-4.0.3&auto=format&fit=crop&w=900&q=80"
+                alt="Solar post cap lights for deck railings"
+                loading="lazy"
+              />
+            </div>
+            <div class="product-content">
+              <h3 class="product-title">Solar Post Cap Lights (Set of 6)</h3>
+              <p class="product-description">Replace standard post caps with solar-powered versions. Available in multiple wood finishes.</p>
+              <div class="product-price">
+                <span class="current-price">$129.99</span>
+              </div>
+              <div class="product-rating">
+                <span class="stars">★★★★☆</span>
+                <span class="rating-count">(167 reviews)</span>
+              </div>
+              <div class="product-actions">
+                <button class="add-to-cart">🛒 Add to Cart</button>
+                <button class="buy-now">⚡ Buy Now</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-product-id="deck-004">
+            <div class="product-image">
+              <img
+                src="https://m.media-amazon.com/images/I/81ePsogLZfL._AC_UF894,1000_QL80_.jpg?ixlib=rb-4.0.3&auto=format&fit=crop&w=900&q=80"
+                alt="Solar-powered string lights over a patio"
+                loading="lazy"
+              />
+            </div>
+            <div class="product-content">
+              <h3 class="product-title">Solar Patio String Lights (48 ft)</h3>
+              <p class="product-description">Warm white LED string lights perfect for creating ambiance on patios and pergolas.</p>
+              <div class="product-price">
+                <span class="current-price">$69.99</span>
+              </div>
+              <div class="product-rating">
+                <span class="stars">★★★★★</span>
+                <span class="rating-count">(289 reviews)</span>
+              </div>
+              <div class="product-actions">
+                <button class="add-to-cart">🛒 Add to Cart</button>
+                <button class="buy-now">⚡ Buy Now</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Payment Options Section -->
+    <section class="payment-section">
+      <div class="container">
+        <h2 class="section-heading">Secure Payment Options</h2>
+        <p class="section-subtitle">Shop with confidence using our secure payment methods</p>
+        
+        <div class="payment-methods">
+          <div class="payment-method">
+            <div class="payment-method-icon">💳</div>
+            <h3 class="payment-method-title">Credit & Debit Cards</h3>
+            <p class="payment-method-description">Secure payment processing with 256-bit SSL encryption. All major cards accepted.</p>
+            <ul class="payment-features">
+              <li>Visa, Mastercard, American Express</li>
+              <li>Secure SSL encryption</li>
+              <li>Instant payment confirmation</li>
+            </ul>
+          </div>
+          
+          <div class="payment-method">
+            <div class="payment-method-icon">📱</div>
+            <h3 class="payment-method-title">Digital Wallets</h3>
+            <p class="payment-method-description">Quick checkout with Apple Pay, Google Pay, and PayPal for faster, more secure payments.</p>
+            <ul class="payment-features">
+              <li>Apple Pay & Google Pay</li>
+              <li>PayPal One-Click checkout</li>
+              <li>Buy Now, Pay Later options</li>
+            </ul>
+          </div>
+          
+          <div class="payment-method">
+            <div class="payment-method-icon">🛡️</div>
+            <h3 class="payment-method-title">Secure Shopping</h3>
+            <p class="payment-method-description">Your security is our priority. We never store your payment information on our servers.</p>
+            <ul class="payment-features">
+              <li>PCI DSS compliant</li>
+              <li>Fraud protection</li>
+              <li>30-day money-back guarantee</li>
+            </ul>
+          </div>
+        </div>
+        
+        <div style="text-align: center; margin-top: 3rem;">
+          <a href="checkout.html" class="btn btn-primary" style="padding: 1rem 3rem; font-size: 1.1rem;">
+            🛒 Proceed to Secure Checkout
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container footer-inner">
+        <div>
+          <h3>About Helios</h3>
+          <ul class="footer-links">
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="about.html#sustainability">Sustainability</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="#">Careers</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Shop</h3>
+          <ul class="footer-links">
+            <li><a href="shop.html">All Products</a></li>
+            <li><a href="#pathway">Pathway Lights</a></li>
+            <li><a href="#garden">Garden Lights</a></li>
+            <li><a href="#deck">Deck Lights</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Support</h3>
+          <ul class="footer-links">
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Shipping Info</a></li>
+            <li><a href="#">Returns & Exchanges</a></li>
+            <li><a href="#">Warranty</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Connect</h3>
+          <p style="color: rgba(255,255,255,0.8); margin-bottom: 1rem; font-size: 0.95rem;">
+            Follow us for updates and inspiration
+          </p>
+          <div class="footer-social">
+            <a href="#" class="social-icon">📘</a>
+            <a href="#" class="social-icon">📸</a>
+            <a href="#" class="social-icon">🐦</a>
+            <a href="#" class="social-icon">📌</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © 2025 Helios Solar Inc. All rights reserved. • Made with ☀️ for a greener planet
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

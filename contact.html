@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Helios Solar Inc – Contact Us</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎄</text></svg>">
+  <meta name="description" content="Contact Helios Solar Inc for product inquiries, support, or partnership opportunities. We're here to help with all your solar lighting needs.">
+</head>
+<body>
+  <div class="page-wrapper">
+    <!-- Header -->
+    <header>
+      <div class="container header-inner">
+        <a href="index.html" class="logo">
+          <div class="logo-icon">H</div>
+          <div class="logo-text">
+            <div>HELIOS</div>
+            <div class="logo-subtitle">SOLAR INC</div>
+          </div>
+        </a>
+
+        <nav>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+          </ul>
+        </nav>
+
+        <a href="cart.html" class="cart-icon">
+          <span>🛒</span>
+          <span id="cart-count">Cart (0)</span>
+        </a>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <span class="hero-label">Get in Touch</span>
+          <h1 class="hero-title">We're Here to Help</h1>
+          <p class="hero-subtext">
+            Have questions about our products, need installation advice, or want to discuss partnership opportunities? Our team is ready to assist you.
+          </p>
+          <div class="hero-actions">
+            <a href="#contact-form" class="btn btn-primary">Send a Message</a>
+            <a href="#contact-info" class="btn btn-secondary">Contact Details</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img
+            src="https://images.unsplash.com/photo-1526498460520-4c246339dccb?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80"
+            alt="Customer support team helping clients"
+            loading="lazy"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Information -->
+    <section id="contact-info">
+      <div class="container">
+        <div class="two-column">
+          <div>
+            <h2 class="section-heading">Contact Information</h2>
+            <p class="section-subtitle">Reach out to us through any of these channels</p>
+            
+            <div class="contact-info">
+              <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 2rem;">
+                <div style="font-size: 2rem;">📧</div>
+                <div>
+                  <h3 style="color: var(--primary);">Email Support</h3>
+                  <p style="color: var(--text-light);">We typically respond within 24 hours</p>
+                </div>
+              </div>
+              
+              <ul>
+                <li>
+                  <strong>General Inquiries:</strong>
+                  <span style="color: var(--text);">hello@heliossolar.com</span>
+                </li>
+                <li>
+                  <strong>Customer Support:</strong>
+                  <span style="color: var(--text);">support@heliossolar.com</span>
+                </li>
+                <li>
+                  <strong>Phone:</strong>
+                  <span style="color: var(--text);">+1 (555) 123-4567</span>
+                </li>
+                <li>
+                  <strong>Business Hours:</strong>
+                  <span style="color: var(--text);">Monday–Friday, 9am–5pm (EST)</span>
+                </li>
+                <li>
+                  <strong>Address:</strong>
+                  <span style="color: var(--text);">1200 Solar Way, Greenfield, ON</span>
+                </li>
+              </ul>
+            </div>
+
+            <div style="margin-top: 3rem;">
+              <h3 style="color: var(--primary); margin-bottom: 1rem;">Wholesale & Partnerships</h3>
+              <p style="color: var(--text-light); margin-bottom: 1rem;">
+                Interested in stocking Helios products or using them in commercial projects?
+              </p>
+              <p>
+                <strong>Email:</strong> partners@heliossolar.com<br>
+                <strong>Phone:</strong> +1 (555) 123-4568
+              </p>
+            </div>
+          </div>
+
+          <div id="contact-form">
+            <h2 class="section-heading">Send Us a Message</h2>
+            <p class="section-subtitle">Fill out the form below and we'll get back to you promptly</p>
+            
+            <form class="checkout-form" style="margin-top: 2rem;">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name">Full Name *</label>
+                  <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                  <label for="email">Email Address *</label>
+                  <input type="email" id="email" name="email" required>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone">
+              </div>
+
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <select id="subject" name="subject">
+                  <option value="">Select a topic</option>
+                  <option value="product-info">Product Information</option>
+                  <option value="order-support">Order Support</option>
+                  <option value="technical-support">Technical Support</option>
+                  <option value="wholesale">Wholesale Inquiry</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message *</label>
+                <textarea id="message" name="message" required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width: 100%; padding: 1rem;">
+                Send Message
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section style="background: var(--light-gray);">
+      <div class="container">
+        <div style="text-align: center; margin-bottom: 3rem;">
+          <h2 class="section-heading">Frequently Asked Questions</h2>
+          <p class="section-subtitle">Quick answers to common questions</p>
+        </div>
+
+        <div style="max-width: 800px; margin: 0 auto;">
+          <div style="margin-bottom: 1.5rem; background: white; padding: 1.5rem; border-radius: var(--radius-md); border: 1px solid var(--medium-gray);">
+            <h3 style="color: var(--primary); margin-bottom: 0.5rem;">How long do solar lights last on a single charge?</h3>
+            <p style="color: var(--text-light);">Most Helios lights provide 8-12 hours of illumination after a full day of sun, depending on the season and location.</p>
+          </div>
+          
+          <div style="margin-bottom: 1.5rem; background: white; padding: 1.5rem; border-radius: var(--radius-md); border: 1px solid var(--medium-gray);">
+            <h3 style="color: var(--primary); margin-bottom: 0.5rem;">Are your lights waterproof?</h3>
+            <p style="color: var(--text-light);">Yes, all Helios outdoor lights are IP65 or higher rated, meaning they're completely protected against dust and can withstand water jets from any direction.</p>
+          </div>
+          
+          <div style="background: white; padding: 1.5rem; border-radius: var(--radius-md); border: 1px solid var(--medium-gray);">
+            <h3 style="color: var(--primary); margin-bottom: 0.5rem;">What is your return policy?</h3>
+            <p style="color: var(--text-light);">We offer a 30-day money-back guarantee on all products. If you're not completely satisfied, you can return your purchase for a full refund.</p>
+          </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 3rem;">
+          <p style="color: var(--text-light);">
+            Can't find what you're looking for? <a href="#contact-form" style="color: var(--primary); text-decoration: none; font-weight: 500;">Contact us directly</a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section>
+      <div class="container">
+        <div style="text-align: center; max-width: 600px; margin: 0 auto;">
+          <h2 style="color: var(--text); margin-bottom: 1rem;">Ready to Illuminate Your Space?</h2>
+          <p style="color: var(--text-light); margin-bottom: 2rem;">
+            Browse our collection of sustainable solar lighting solutions.
+          </p>
+          <a href="shop.html" class="btn btn-primary" style="padding: 1rem 3rem; font-size: 1.1rem;">
+            Shop Solar Lights
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container footer-inner">
+        <div>
+          <h3>About Helios</h3>
+          <ul class="footer-links">
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="about.html#sustainability">Sustainability</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="#">Careers</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Shop</h3>
+          <ul class="footer-links">
+            <li><a href="shop.html">All Products</a></li>
+            <li><a href="shop.html#christmas">Christmas Lights</a></li>
+            <li><a href="shop.html#pathway">Pathway Lights</a></li>
+            <li><a href="shop.html#garden">Garden Lights</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Support</h3>
+          <ul class="footer-links">
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="#">Warranty</a></li>
+            <li><a href="#">Returns</a></li>
+            <li><a href="#">Installation Guides</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Connect</h3>
+          <p style="color: rgba(255,255,255,0.8); margin-bottom: 1rem; font-size: 0.95rem;">
+            Follow us for updates and inspiration
+          </p>
+          <div class="footer-social">
+            <a href="#" class="social-icon facebook">f</a>
+            <a href="#" class="social-icon instagram">IG</a>
+            <a href="#" class="social-icon x-twitter">X</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © 2025 Helios Solar Inc. All rights reserved. • 🎄 Merry Christmas & Happy Holidays
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
